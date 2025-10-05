@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cambridge O Level Accounting 7707 — Syllabus (2023–2025) & Flashcards</title>
+  <style>
+    :root{
+      --accent:#0b5ed7;
+      --muted:#666;
+      --card:#fff;
+      --bg:#f7f9fc;
+      --shadow: 0 6px 18px rgba(15,23,42,0.08);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{margin:0;background:var(--bg);color:#0b1726;line-height:1.45}
+    header{background:linear-gradient(90deg,#0b5ed7, #39a2ff);color:#fff;padding:28px 20px}
+    .wrap{max-width:1100px;margin:22px auto;padding:0 18px}
+    h1{margin:0 0 6px;font-weight:700}
+    p.lead{margin:0;color:rgba(255,255,255,0.95)}
+    main{display:grid;grid-template-columns:1fr 380px;gap:20px;margin-top:18px}
+    .panel{background:var(--card);padding:18px;border-radius:10px;box-shadow:var(--shadow)}
+    .syllabus h2{margin-top:0}
+    ul.topics{padding-left:18px}
+    ul.sub{padding-left:16px;color:var(--muted)}
+    .formulas pre{background:#f4f7fb;padding:12px;border-radius:8px;overflow:auto}
+    .flash-controls{display:flex;gap:8px;align-items:center;margin:12px 0}
+    .btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;border:0;cursor:pointer}
+    .btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,94,215,0.12)}
+    .flashcard{height:260px;display:flex;align-items:center;justify-content:center;border-radius:10px;padding:18px;box-shadow:var(--shadow);background:linear-gradient(180deg,#fff,#f8fbff);cursor:pointer;user-select:none}
+    .flash-front{font-weight:700;font-size:1.05rem}
+    .flash-back{font-size:0.98rem;color:var(--muted)}
+    .meta{font-size:0.85rem;color:var(--muted);margin-bottom:12px}
+    footer{max-width:1100px;margin:22px auto;padding:0 18px;color:var(--muted);font-size:0.9rem}
+    @media(max-width:980px){ main{grid-template-columns:1fr} .flashcard{height:220px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Cambridge O Level Accounting (7707) — Syllabus (2023–2025)</h1>
+      <p class="lead">Complete syllabus topics, all official formulas (ratios), and interactive flashcards — based on the official Cambridge syllabus. Sources: Cambridge International syllabus and subject page.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main>
+      <!-- LEFT: Syllabus & formulas -->
+      <section class="panel syllabus" id="syllabus">
+        <div class="meta">Source: Cambridge O Level Accounting 7707 (Syllabus 2023–2025). See footer for citations.</div>
+
+        <h2>Subject content — full topic list</h2>
+        <p><strong>In all sections candidates must be able to apply understanding to varied accounting scenarios.</strong></p>
+
+        <ol>
+          <li>
+            <strong>1. The fundamentals of accounting</strong>
+            <ul class="sub">
+              <li>1.1 The purpose of accounting — difference between bookkeeping and accounting; purposes of measuring profit/loss; role for monitoring and decision-making.</li>
+              <li>1.2 The accounting equation — meaning of assets, liabilities and owner’s equity; apply accounting equation.</li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>2. Sources and recording of data</strong>
+            <ul class="sub">
+              <li>2.1 The double entry system of bookkeeping — outline double entry; process accounting data; prepare and post ledger accounts.</li>
+              <li>2.2 Business documents — invoice, debit/credit note, statement of account, cheque, receipt, paying-in slip, bank statement; complete pro-forma documents.</li>
+              <li>2.3 Books of prime entry — cash book (dual function), petty cash, sales/purchases journals, returns journals, general journal; imprest system; discounts; record electronic payments/transfers.</li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>3. Verification of accounting records</strong>
+            <ul class="sub">
+              <li>3.1 The trial balance — prepare and amend trial balances; uses and limitations.</li>
+              <li>3.2 Correction of errors — journal entries, suspense accounts; effect on profit and statement of financial position.</li>
+              <li>3.3 Bank reconciliation — purpose of bank statement; update cash book for bank charges/interest/direct debits/standing orders/credit transfers; prepare bank reconciliation including unpresented cheques & uncredited deposits.</li>
+              <li>3.4 Control accounts — purpose of purchases and sales ledger control accounts; prepare control accounts including discounts, returns, irrecoverable debts, dishonoured cheques, contra entries, refunds, opening/closing balances (candidates do not need to reconcile with individual ledger balances nor prepare control accounts which are part of double-entry system).</li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>4. Accounting procedures</strong>
+            <ul class="sub">
+              <li>4.1 Capital and revenue expenditure & receipts — distinguish and account for each; effect on profit and asset valuation of incorrect treatment.</li>
+              <li>4.2 Depreciation & disposal of non-current assets — define depreciation; straight-line, reducing balance, revaluation methods; ledger entries for depreciation and disposal (including disposal accounts).</li>
+              <li>4.3 Other payables and receivables — accruals & prepayments; ledger and journal entries for accrued/prepaid expenses and incomes.</li>
+              <li>4.4 Irrecoverable debts & provision for doubtful debts — record irrecoverable debts and recoveries; establish and adjust provision for doubtful debts.</li>
+              <li>4.5 Valuation of inventory — lower of cost and net realisable value; inventory valuation statements; effect on gross profit, profit for the year, equity and asset valuation.</li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>5. Preparation of financial statements</strong>
+            <ul class="sub">
+              <li>5.1 Sole traders — prepare income statements and statements of financial position with year-end adjustments (accruals/prepayments, depreciation, irrecoverable debts, provisions, goods for owner, etc.).</li>
+              <li>5.2 Partnerships — features of partnerships, partnership agreement, appropriation account; prepare income statements, appropriation accounts and statements of financial position (note: admission/departure/dissolution not required).</li>
+              <li>5.3 Limited companies — advantages/disadvantages, limited liability; prepare accounts for companies (candidates not expected to understand complex share issues, share premium, capital redemption reserve; understand redeemable vs non-redeemable preference shares).</li>
+              <li>5.4 Clubs and societies — receipts & payments accounts; income & expenditure accounts; prepare accounts for revenue-generating activities and accumulated fund.</li>
+              <li>5.5 Manufacturing accounts — direct vs indirect costs; direct materials, direct labour, prime cost, factory overheads; work-in-progress adjustments; factory cost of production; prepare manufacturing accounts and financial statements.</li>
+              <li>5.6 Incomplete records (single-entry) — opening and closing statements of affairs; calculate profit/loss from change in capital; infer sales/purchases/gross profit/receivables/payables; prepare accounts from incomplete records (sole trader only).</li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>6. Analysis and interpretation</strong>
+            <ul class="sub">
+              <li>6.1 Calculation & understanding of accounting ratios — gross margin, profit margin, ROCE, current ratio, acid-test ratio, inventory turnover (times), trade receivables turnover (days), trade payables turnover (days).</li>
+              <li>6.2 Interpretation — compare results between years; recommend improvements for profitability and working capital; significance of gross margin vs profit margin; relationship between profits, inventory valuation and turnover.</li>
+              <li>6.3 Inter-firm comparison — limitations and problems of comparisons.</li>
+              <li>6.4 Interested parties — uses of accounting information by owners, managers, trade payables, banks, investors, club members, governments/tax authorities.</li>
+              <li>6.5 Limitations of accounting statements — historic cost, definitional difficulties, non-financial aspects.</li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>7. Accounting principles and policies</strong>
+            <ul class="sub">
+              <li>7.1 Accounting principles — matching, business entity, consistency, duality, going concern, historic cost, materiality, money measurement, prudence, realisation.</li>
+              <li>7.2 Accounting policies — influence of international accounting standards; objectives in selecting policies: comparability, relevance, reliability, understandability.</li>
+            </ul>
+          </li>
+        </ol>
+
+        <hr />
+
+        <h2>Appendix — Official formulas / ratios (as listed in syllabus)</h2>
+        <div class="formulas">
+          <pre>
+Profitability ratios
+(i) Gross margin = (Gross Profit / Revenue) × 100
+    Mark-up = (Gross Profit / Cost of sales) × 100
+
+(ii) Profit margin = (Profit for the year / Revenue) × 100
+
+(iii) Return on Capital Employed (ROCE) =
+     (Net profit before interest / Capital employed) × 100
+     [Capital employed = Issued shares + Reserves + Non-current liabilities]
+
+Liquidity ratios
+(i) Current ratio = Current Assets / Current Liabilities
+
+(ii) Liquid (Acid test) ratio = (Current Assets − Inventory) / Current Liabilities
+
+(iii) Rate of inventory turnover (times) = Cost of Goods Sold / Average Inventory
+
+(iv) Trade receivables turnover (days) =
+     (Trade receivables / Credit sales) × 365
+
+(v) Trade payables turnover (days) =
+     (Trade payables / Credit purchases) × 365
+          </pre>
+        </div>
+
+        <p style="font-size:0.9rem;color:var(--muted);margin-top:8px">
+          Notes: these formulas are reproduced from the official Cambridge O Level Accounting (7707) Appendix. Use the official syllabus for precise wording and examples.  [oai_citation:2‡Cambridge International](https://www.cambridgeinternational.org/Images/597278-2023-2025-syllabus.pdf)
+        </p>
+      </section>
+
+      <!-- RIGHT: Flashcards -->
+      <aside class="panel" id="flashcards">
+        <h2>Flashcards — Syllabus 7707 (interactive)</h2>
+        <div class="meta">Click a card to flip. Use Next/Prev or Shuffle.</div>
+
+        <div id="cardWrap" style="margin-top:12px">
+          <div id="card" class="flashcard" role="button" tabindex="0" aria-pressed="false">
+            <div class="flash-front">Loading...</div>
+            <div class="flash-back" style="display:none"></div>
+          </div>
+        </div>
+
+        <div class="flash-controls">
+          <button id="prevBtn" class="btn ghost">Prev</button>
+          <button id="nextBtn" class="btn ghost">Next</button>
+          <button id="shuffleBtn" class="btn">Shuffle</button>
+          <button id="showAll" class="btn ghost" title="Show all flashcards in a quick list">List</button>
+        </div>
+
+        <div id="listPanel" style="display:none;margin-top:12px;max-height:260px;overflow:auto"></div>
+      </aside>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <strong>Official sources:</strong>
+      <ul>
+        <li>Cambridge O Level Accounting (7707) syllabus (2023–2025). (Syllabus PDF used to extract topics & formulas.)  [oai_citation:3‡Cambridge International](https://www.cambridgeinternational.org/Images/597278-2023-2025-syllabus.pdf)</li>
+        <li>Cambridge International — Accounting (7707) programme page.  [oai_citation:4‡Cambridge International](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-o-level-accounting-7707/?utm_source=chatgpt.com)</li>
+      </ul>
+      <p style="margin-top:8px">Produced automatically from the official syllabus. If you'd like the site customized (styles, downloadable PDF, extra practice questions, or exporting flashcards to Anki/CSV), tell me what format you want and I'll add it.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Flashcards content (generated from syllabus + formulas)
+    const flashcards = [
+      {q:"1.1 What is the difference between bookkeeping and accounting?", a:"Bookkeeping records transactions; accounting interprets, classifies and reports those records to measure profit/loss and support decisions."},
+      {q:"1.2 What is the accounting equation?", a:"Assets = Liabilities + Owner's equity (or Capital)."},
+      {q:"2.1 What is the double-entry system?", a:"Every transaction affects at least two accounts with equal debits and credits; used to prepare ledger accounts and financial statements."},
+      {q:"2.2 List common business documents.", a:"Invoice, debit note, credit note, statement of account, cheque, receipt, paying-in slip, bank statement."},
+      {q:"2.3 Name the books of prime entry.", a:"Cash book, petty cash book, sales journal, purchases journal, sales returns journal, purchases returns journal, general journal."},
+      {q:"3.1 What is a trial balance?", a:"A statement of ledger balances at a given date used to check arithmetical accuracy (but has limitations)."},
+      {q:"3.2 How are errors corrected?", a:"By journal entries or suspense accounts; correction affects profit and statement of financial position."},
+      {q:"3.3 Purpose of bank reconciliation?", a:"To reconcile the cash book with the bank statement by accounting for unpresented cheques, uncredited deposits, bank charges, etc."},
+      {q:"3.4 What are control accounts?", a:"Summary ledger accounts (sales ledger control, purchases ledger control) showing totals of individual receivables/payables."},
+      {q:"4.1 What is the difference between capital and revenue expenditure?", a:"Capital expenditure creates or improves non-current assets; revenue expenditure is for day-to-day running costs and is expensed."},
+      {q:"4.2 Name methods of depreciation.", a:"Straight-line, reducing (diminishing) balance, revaluation."},
+      {q:"4.3 What are accruals and prepayments?", a:"Accruals: expenses incurred but not yet paid; Prepayments: expenses paid in advance. Similar for income."},
+      {q:"4.4 How are irrecoverable debts treated?", a:"Irrecoverable debts are written off as expenses; recoveries are recorded when collected. Provision for doubtful debts is an estimate contra to receivables."},
+      {q:"4.5 Basis of inventory valuation?", a:"Inventory valued at lower of cost and net realisable value; inventory valuation affects gross profit and financial position."},
+      {q:"5.1 What accounts do sole traders prepare?", a:"Income statement (trading & profit and loss) and statement of financial position (balance sheet) with year-end adjustments."},
+      {q:"5.2 What is an appropriation account (partnership)?", a:"An account showing distribution of profit to partners (interest on capital, salaries, and profit shares)." },
+      {q:"5.3 What is limited liability?", a:"Shareholders' liability is limited to the amount unpaid on their shares; the company is a separate legal entity."},
+      {q:"5.4 What is an accumulated fund (clubs)?", a:"The accumulated fund is the equivalent of owners' equity, being retained surpluses for clubs/societies."},
+      {q:"5.5 What is prime cost?", a:"Prime cost = Direct materials + Direct labour."},
+      {q:"5.6 How to calculate profit from changes in capital (incomplete records)?", a:"Profit = Closing capital − Opening capital + Drawings − Capital introduced (use statement of affairs method)."},
+      {q:"6.1 Gross margin formula?", a:"Gross margin = (Gross profit / Revenue) × 100. Mark-up = (Gross profit / Cost of sales) × 100."},
+      {q:"6.1 Profit margin formula?", a:"Profit margin = (Profit for the year / Revenue) × 100."},
+      {q:"6.1 ROCE formula?", a:"ROCE = (Net profit before interest / Capital employed) × 100."},
+      {q:"6.1 Current ratio formula?", a:"Current ratio = Current assets / Current liabilities."},
+      {q:"6.1 Acid-test (quick) ratio formula?", a:"Acid test = (Current assets − Inventory) / Current liabilities."},
+      {q:"6.1 Inventory turnover formula?", a:"Rate of inventory turnover = Cost of goods sold / Average inventory (answer in times)."},
+      {q:"6.1 Trade receivables turnover (days)?", a:"(Trade receivables / Credit sales) × 365 (answer in days)."},
+      {q:"6.1 Trade payables turnover (days)?", a:"(Trade payables / Credit purchases) × 365 (answer in days)."},
+      {q:"7.1 List key accounting principles.", a:"Matching, business entity, consistency, duality, going concern, historic cost, materiality, money measurement, prudence, realisation."},
+      {q:"7.2 Objectives in selecting accounting policies?", a:"Comparability, relevance, reliability, understandability."}
+    ];
+
+    // UI logic
+    let idx = 0;
+    let shuffled = [...flashcards];
+
+    function renderCard(i){
+      const card = document.getElementById('card');
+      const front = card.querySelector('.flash-front');
+      const back = card.querySelector('.flash-back');
+      const fc = shuffled[i];
+      front.style.display = '';
+      back.style.display = 'none';
+      front.textContent = fc.q;
+      back.textContent = fc.a;
+      card.setAttribute('data-index', i);
+      card.setAttribute('aria-label', `Flashcard ${i+1} of ${shuffled.length}`);
+    }
+
+    function nextCard(){
+      idx = (idx + 1) % shuffled.length;
+      renderCard(idx);
+    }
+    function prevCard(){
+      idx = (idx - 1 + shuffled.length) % shuffled.length;
+      renderCard(idx);
+    }
+    function shuffle(){
+      for(let i=shuffled.length-1;i>0;i--){
+        const j=Math.floor(Math.random()*(i+1));
+        [shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];
+      }
+      idx = 0;
+      renderCard(idx);
+    }
+
+    document.addEventListener('DOMContentLoaded', ()=>{
+      // initial
+      renderCard(0);
+
+      const card = document.getElementById('card');
+      card.addEventListener('click', ()=>{
+        const front = card.querySelector('.flash-front');
+        const back = card.querySelector('.flash-back');
+        if(front.style.display !== 'none'){
+          front.style.display = 'none';
+          back.style.display = '';
+        } else {
+          front.style.display = '';
+          back.style.display = 'none';
+        }
+      });
+
+      document.getElementById('nextBtn').addEventListener('click', nextCard);
+      document.getElementById('prevBtn').addEventListener('click', prevCard);
+      document.getElementById('shuffleBtn').addEventListener('click', ()=>{
+        shuffled = [...flashcards];
+        shuffle();
+      });
+
+      document.getElementById('showAll').addEventListener('click', ()=>{
+        const panel = document.getElementById('listPanel');
+        if(panel.style.display === 'none'){
+          panel.style.display = '';
+          panel.innerHTML = shuffled.map((f,i)=>`<div style="padding:8px;border-bottom:1px solid #f0f3f8"><strong>${i+1}.</strong> ${f.q} <div style="color:var(--muted);margin-top:4px">${f.a}</div></div>`).join('');
+        } else {
+          panel.style.display = 'none';
+        }
+      });
+
+      // keyboard
+      document.addEventListener('keydown', (e)=>{
+        if(e.key === 'ArrowRight') nextCard();
+        if(e.key === 'ArrowLeft') prevCard();
+        if(e.key === ' ') {
+          e.preventDefault();
+          document.getElementById('card').click();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
